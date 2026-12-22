@@ -7,6 +7,12 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
+    "file": "116.jpg",
+    "type": "photo",
+    "width": 1080,
+    "height": 606
+  },
+  {
     "file": "11c923a5-3d24-428f-9148-8d14a6e334f6.jpg",
     "type": "photo",
     "width": 703,
@@ -25,13 +31,31 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
+    "file": "30fe1793-3f88-4414-9a87-3a40420b6c3b.jpg",
+    "type": "photo",
+    "width": 810,
+    "height": 1080
+  },
+  {
     "file": "3caf5bf1-21e7-4cc5-b060-b8b70dc962e6.jpg",
     "type": "photo",
     "width": 762,
     "height": 1080
   },
   {
+    "file": "5dcb1cfb-fb58-4639-83fa-deee3a4cddb4.jpg",
+    "type": "photo",
+    "width": 810,
+    "height": 1080
+  },
+  {
     "file": "602b0ca5-7847-479e-ab22-cc8fd047df83.jpg",
+    "type": "photo",
+    "width": 810,
+    "height": 1080
+  },
+  {
+    "file": "79bc1280-fb25-4981-be63-15d171305128.jpg",
     "type": "photo",
     "width": 810,
     "height": 1080
@@ -69,9 +93,15 @@ const GALLERY_ITEMS = [
   {
     "file": "BD34F0BD-390D-4CDD-9D09-D8DD5E4AFB59.mp4",
     "type": "video",
-    "width": 1080,
-    "height": 1920,
+    "width": 406,
+    "height": 720,
     "thumb": "thumbs/BD34F0BD-390D-4CDD-9D09-D8DD5E4AFB59.jpg"
+  },
+  {
+    "file": "bef84c5d-0d76-4cbc-bd8f-2140dc3f4066.jpg",
+    "type": "photo",
+    "width": 810,
+    "height": 1080
   },
   {
     "file": "ChatGPT Image Sep 5, 2026, 10_24_09 AM.jpg",
@@ -82,16 +112,9 @@ const GALLERY_ITEMS = [
   {
     "file": "Copia de IMG_3712.MOV (1).mp4",
     "type": "video",
-    "width": 1920,
-    "height": 1080,
+    "width": 1280,
+    "height": 720,
     "thumb": "thumbs/Copia de IMG_3712.MOV (1).jpg"
-  },
-  {
-    "file": "Copia de VIDEO-2024-08-05-20-09-24 (1).mp4",
-    "type": "video",
-    "width": 1080,
-    "height": 1920,
-    "thumb": "thumbs/Copia de VIDEO-2024-08-05-20-09-24 (1).jpg"
   },
   {
     "file": "d43a36e2-43ad-46b5-b1a2-f8126753e0e0.jpg",
@@ -138,8 +161,8 @@ const GALLERY_ITEMS = [
   {
     "file": "f3820f2c-fcee-4f18-8842-7139f2a383c4.mp4",
     "type": "video",
-    "width": 480,
-    "height": 864,
+    "width": 400,
+    "height": 720,
     "thumb": "thumbs/f3820f2c-fcee-4f18-8842-7139f2a383c4.jpg"
   },
   {
@@ -187,8 +210,8 @@ const GALLERY_ITEMS = [
   {
     "file": "IMG_1895.mp4",
     "type": "video",
-    "width": 1080,
-    "height": 1920,
+    "width": 406,
+    "height": 720,
     "thumb": "thumbs/IMG_1895.jpg"
   },
   {
@@ -196,6 +219,12 @@ const GALLERY_ITEMS = [
     "type": "photo",
     "width": 1080,
     "height": 810
+  },
+  {
+    "file": "IMG_20180705_121709.jpg",
+    "type": "photo",
+    "width": 1080,
+    "height": 1029
   },
   {
     "file": "IMG_2063.jpg",
@@ -224,8 +253,8 @@ const GALLERY_ITEMS = [
   {
     "file": "IMG_2441.jpg",
     "type": "photo",
-    "width": 1080,
-    "height": 810
+    "width": 810,
+    "height": 1080
   },
   {
     "file": "IMG_2453.jpg",
@@ -300,24 +329,10 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
-    "file": "IMG_3636.mp4",
-    "type": "video",
-    "width": 1080,
-    "height": 1920,
-    "thumb": "thumbs/IMG_3636.jpg"
-  },
-  {
     "file": "IMG_3681.jpg",
     "type": "photo",
     "width": 810,
     "height": 1080
-  },
-  {
-    "file": "IMG_3685.mp4",
-    "type": "video",
-    "width": 1080,
-    "height": 1920,
-    "thumb": "thumbs/IMG_3685.jpg"
   },
   {
     "file": "IMG_3704.jpg",
@@ -344,13 +359,6 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
-    "file": "IMG_3850.mp4",
-    "type": "video",
-    "width": 1080,
-    "height": 1920,
-    "thumb": "thumbs/IMG_3850.jpg"
-  },
-  {
     "file": "IMG_3901.jpg",
     "type": "photo",
     "width": 1080,
@@ -375,13 +383,6 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
-    "file": "IMG_4028.mp4",
-    "type": "video",
-    "width": 2160,
-    "height": 3840,
-    "thumb": "thumbs/IMG_4028.jpg"
-  },
-  {
     "file": "IMG_4030.jpg",
     "type": "photo",
     "width": 810,
@@ -395,6 +396,12 @@ const GALLERY_ITEMS = [
   },
   {
     "file": "IMG_4132.jpg",
+    "type": "photo",
+    "width": 1080,
+    "height": 810
+  },
+  {
+    "file": "IMG_4134.jpg",
     "type": "photo",
     "width": 1080,
     "height": 810
@@ -436,12 +443,6 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
-    "file": "IMG_4349.jpg",
-    "type": "photo",
-    "width": 810,
-    "height": 1080
-  },
-  {
     "file": "IMG_4357.jpg",
     "type": "photo",
     "width": 810,
@@ -466,10 +467,16 @@ const GALLERY_ITEMS = [
     "height": 1080
   },
   {
-    "file": "IMG_4472.jpg",
+    "file": "IMG_4600.jpg",
     "type": "photo",
-    "width": 1080,
-    "height": 810
+    "width": 598,
+    "height": 1080
+  },
+  {
+    "file": "IMG_4670 (1).jpg",
+    "type": "photo",
+    "width": 810,
+    "height": 1080
   },
   {
     "file": "PHOTO-2024-10-23-15-59-00.jpg",
@@ -564,15 +571,15 @@ const GALLERY_ITEMS = [
   {
     "file": "ScreenRecording_04-19-2025 15-19-39_1.MOV.mp4",
     "type": "video",
-    "width": 1920,
-    "height": 1080,
+    "width": 1280,
+    "height": 720,
     "thumb": "thumbs/ScreenRecording_04-19-2025 15-19-39_1.MOV.jpg"
   },
   {
     "file": "ScreenRecording_04-19-2025 20-50-39_1.MOV.mp4",
     "type": "video",
-    "width": 1920,
-    "height": 1080,
+    "width": 1280,
+    "height": 720,
     "thumb": "thumbs/ScreenRecording_04-19-2025 20-50-39_1.MOV.jpg"
   },
   {
@@ -584,8 +591,8 @@ const GALLERY_ITEMS = [
   {
     "file": "VIDEO-2026-07-26-14-17-24.mp4",
     "type": "video",
-    "width": 640,
-    "height": 352,
+    "width": 1310,
+    "height": 720,
     "thumb": "thumbs/VIDEO-2026-07-26-14-17-24.jpg"
   }
 ];
